@@ -178,10 +178,10 @@ importers:
         version: 17.14.0
       vite:
         specifier: ^8.4.0
-        version: 8.4.0(terser@5.51.2)
+        version: 8.4.0(terser@5.51.4)
       vite-plugin-minify:
         specifier: ^3.0.0
-        version: 3.0.0(vite@8.4.0(terser@5.51.2))
+        version: 3.0.0(vite@8.4.0(terser@5.51.4))
 
 packages:
 
@@ -966,8 +966,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1564,7 +1564,7 @@ snapshots:
       entities: 8.1.0
       lightningcss: 1.33.0
       svgo: 4.1.0
-      terser: 5.51.2
+      terser: 5.51.4
 
   iconv-lite@0.6.3:
     dependencies:
@@ -1768,7 +1768,7 @@ snapshots:
       picocolors: 1.1.1
       sax: 1.6.1
 
-  terser@5.51.2:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.19.0
@@ -1788,14 +1788,14 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite-plugin-minify@3.0.0(vite@8.4.0(terser@5.51.2)):
+  vite-plugin-minify@3.0.0(vite@8.4.0(terser@5.51.4)):
     dependencies:
       html-minifier-next: 6.2.11
-      vite: 8.4.0(terser@5.51.2)
+      vite: 8.4.0(terser@5.51.4)
     transitivePeerDependencies:
       - '@swc/core'
 
-  vite@8.4.0(terser@5.51.2):
+  vite@8.4.0(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -1805,7 +1805,7 @@ snapshots:
     optionalDependencies:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
-      terser: 5.51.2
+      terser: 5.51.4
 
   which@2.0.2:
     dependencies:
